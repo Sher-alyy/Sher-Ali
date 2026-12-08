@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Sher Ali 
 
-🎓 Computer Science Student @ SZABIST Islamabad (3rd Semester)  
+🎓 Computer Science Student @ SZABIST Islamabad  
 💻 Skilled in **C++ (OOP ✅ | DSA 🔄)**  
 🐍 Learning **Python for Data Science**  
 🚀 Passionate about coding, problem-solving, and continuous learning  
